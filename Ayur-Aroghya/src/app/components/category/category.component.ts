@@ -10,7 +10,7 @@ import { ProductServiceService } from 'src/app/services/product-service.service'
 
 export class CategoryComponent implements OnInit {
 
-  categories: import("E:/Ayur Aroghya/Ayur-Aroghya/src/app/common/category").Category[];
+  categories: import("../../common/category").Category[];
 
   constructor(private productservice:ProductServiceService,
     private route:Router,

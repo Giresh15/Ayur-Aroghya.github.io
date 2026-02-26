@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductServiceService } from 'src/app/services/product-service.service';
-import { Usertype } from 'E:/Ayur Aroghya/Ayur-Aroghya/src/app/common/usertype';
+import { Usertype } from '../../common/usertype';
 
 @Component({
   selector: 'app-user',
